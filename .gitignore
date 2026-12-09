@@ -1,0 +1,14 @@
+Project/Objects/
+Project/Listings/
+Project/RTE/
+Project/*.uvguix.*
+Project/*.uvoptx
+Project/*.uvprojx.bak
+Project/*.uvoptx.bak
+Project/*.build.log
+tmp/
+__pycache__/
+*.pyc
+
+# 工程所需官方库文件已包含在 CMSIS / FWLIB 中。
+GD32F50x_Firmware_Library_V1.0.3/
